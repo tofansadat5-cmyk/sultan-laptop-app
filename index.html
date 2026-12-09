@@ -15705,5 +15705,19 @@ html body.dark:not(#_):not(#__):not(#___):not(#____):not(#_____):not(#______) .m
 }
 </style>
 
+<style id="laptop-download-link">
+#laptopDownloadLink{
+  position:fixed;top:42px;left:14px;z-index:1999;
+  display:inline-flex;align-items:center;gap:7px;
+  padding:10px 14px;border:1px solid #d5b66b;border-radius:12px;
+  background:linear-gradient(135deg,#173b57,#0f766e);color:#fff!important;
+  font-size:13px;font-weight:800;text-decoration:none!important;
+  box-shadow:0 5px 16px rgba(10,35,48,.22)
+}
+#laptopDownloadLink:hover{filter:brightness(1.08)}
+@media(max-width:699px){#laptopDownloadLink{top:auto;bottom:calc(14px + env(safe-area-inset-bottom));left:12px;padding:8px 11px;font-size:12px}}
+</style>
+<a id="laptopDownloadLink" href="Sultan-Laptop.zip" download>⬇ دانلود نسخهٔ لپ‌تاپ</a>
+
 </body>
 </html>
